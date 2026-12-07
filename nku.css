@@ -1,0 +1,10 @@
+.roles{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.roles article{padding:26px;border:1px solid var(--line);background:var(--panel);border-radius:9px}
+.roles h3{font-size:24px;margin-top:12px}
+.roles p{font-size:16px}
+.feature p strong{display:inline;font-size:inherit;font-weight:700}
+.feature figcaption{margin-top:12px}
+.feature{min-height:0}
+.role{font-size:clamp(23px,2vw,33px);color:var(--c)}
+@media(max-width:760px){.roles{grid-template-columns:1fr}.roles article{padding:18px}.role{font-size:21px}.location{font-size:13px}.stats b{font-size:25px}}
+@media(max-width:480px){h2{font-size:clamp(26px,7.7vw,34px)}h2,h3,.roles{overflow-wrap:anywhere}.roles{grid-template-columns:minmax(0,1fr)}.roles h3{font-size:21px}}
